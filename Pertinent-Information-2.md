@@ -3,7 +3,7 @@
 Application-->
 
 Automatic coin sorting or counting machine can be used in banks, cash counter, hotels etc. this can also be attached to do donation boxes. This machine saves time and manpower to sort and count the coins. This can be used wherever coins are paid
-
+![](https://camo.githubusercontent.com/eacce178c33e05bf6cee7f9ea1405ceb13151ab073202a371d621b0aaef20340/68747470733a2f2f692e7974696d672e636f6d2f76692f796b765545384164384c732f6d617872657364656661756c742e6a7067)
 |No|COMPONENTS|USES|
 |--|----------|----|
 |01|Arduino Mega|It has 54 digital input/output pins (of which 15 can be used as PWM outputs),16 analog inputs,4 UARTs (hardware serial ports),a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button|
