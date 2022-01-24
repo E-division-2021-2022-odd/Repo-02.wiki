@@ -3,7 +3,7 @@ Introduction
 The initial motivation of this project comes from the daily issue that encountered by many international students during their grocery shopping. There are many different kinds of coin used in the US.: quarter dollar, dime, 5 cents, 1 cent, and international students often have a hard time when they are trying to use some of the change they got after grocery shopping. They can barely distinguish between 5 cent, 1 cent and 1 dim without taking a really close look at them. Thus, for this project, we propose a device that can do the job for us.
 
 For this project, we were interested in using computer vision based technology along with image processing to design a sorting machine that can sort some common US coins automatically for us. The design was built on the Raspberry Pi platform with OpenCV. Thie device utilizes several image processing techniques to perform the coin classification. This device support speed control at users’ will, and provides general information, such as coin type, counts, and total value of a single round of operation instead of simply doing the sorting. By using this device, user can not only have a bunch of coins sorted in order, but also obtain a total value of the change been sorted.
-
+![](https://camo.githubusercontent.com/0267b7a774806e4ffb584e723d19384af93c7326599ac65ec82343e819d0db7b/68747470733a2f2f636f75727365732e6563652e636f726e656c6c2e6564752f656365353939302f454345353732355f537072696e67323031385f50726f6a656374732f736c323935345f67633533352f776562736974652f73616d706c655f636f6f6c5f776562736974652f706963732f70726f6a6563742e6a7067)
 
 
 Project Objective:
