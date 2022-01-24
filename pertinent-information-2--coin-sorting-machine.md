@@ -17,6 +17,11 @@ Automatic coin sorting or counting machine can be used in banks, cash counter, h
 |09|Breadboard|A breadboard is a plastic board with a bunch of tiny holes in it. These holes easily insert electronic components to prototype| 
 
  As listed these are the components used to make a coin sorter machine which is easy to use and less cost. The benefits of using the coin sorting machine is--->
+* Saving Valuable Time
+* Saving Money
+* Decrease in cost and Lost
+
+Links that I refered tp collect the more important benefits and application of coin sorter machine is---->
 
 
 
