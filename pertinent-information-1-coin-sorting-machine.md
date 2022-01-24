@@ -3,7 +3,7 @@ Application-->
 
 Automatic coin sorting and counting machine can be used in banks, cash counters, hotels etc. This can also be attached to donation boxes. This machine saves time and manpower to sort and count the coins. This can be used wherever coins are paid
 
- Fig(1.1)
+ 
 
 Components:----->>
 
