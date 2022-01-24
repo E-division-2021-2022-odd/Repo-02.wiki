@@ -14,4 +14,12 @@ Automatic coin sorting or counting machine can be used in banks, cash counter, h
 |06|DC plug Adapter|A DC connecter (or DC plug) is an electrical connector for suppling direct current (DC) power. In comparison with the DC connector< AC domestic power plugs and sockets have more standard types that cannot be interchanged.|
 |07|Battery|The 9v battery, is a common size of battery which was introduced mainly for the erly transistor radios. It has a rectangular shaped prism which contains the rounded edges and also a polarized snap connector at the top|
 |08|Battery Holder|The primary function of a battery holder is to keep cells fixed in place safely and securely while conveying power from the batteries to the device in question.|
-|09|Breadboard|A breadboard is a plastic board with a bunch of tiny holes in it. These holes easily insert electronic components to prototype|              
+|09|Breadboard|A breadboard is a plastic board with a bunch of tiny holes in it. These holes easily insert electronic components to prototype| 
+
+ As listed these are the components used to make a coin sorter machine which is easy to use and less cost. The benefits of using the coin sorting machine is--->
+
+
+
+https://circuitdigest.com/microcontroller-projects/arduino-coin-sorter-and-counter
+
+https://www.irjet.net/archives/V8/i3/IRJET-V8I3235.pdf
