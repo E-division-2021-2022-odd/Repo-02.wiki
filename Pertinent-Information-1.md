@@ -22,3 +22,21 @@ Sorting: The sorting operation of this design was entirely developed in software
 link that i reffered:----->
 
 https://courses.ece.cornell.edu/ece5990/ECE5725_Spring2018_Projects/sl2954_gc535/website/sample_cool_website/index.html#:~:text=Project%20Objective%3A,each%20kind%20after%20every%20operation.
+
+
+***
+Pertinent Information 2
+
+How it works : https://youtu.be/R6OPFV0uBOA 
+
+
+
+
+This video is about Coin sorting and counting Machine from Cardboard and Arduino with out Any Sensor
+
+Hardware
+1. Arduino mega
+2. LCD 16x2  i2c
+3. Resistor 1M ohm x4
+4. Male Pin Strip
+5. Wires
