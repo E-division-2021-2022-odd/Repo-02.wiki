@@ -42,3 +42,9 @@ Hardware
 3. Resistor 1M ohm x4
 4. Male Pin Strip
 5. Wires
+
+
+***
+
+Pertinent Information 3
+It is Arduino based paper currency counting machine a sensor. Using IR sensor this machine counts and sorts the coins in different section with the help of an Infrared Sensor.
