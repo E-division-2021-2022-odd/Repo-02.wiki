@@ -31,6 +31,8 @@ Pertinent Information 2
 
 How it works : https://youtu.be/R6OPFV0uBOA 
 
+![](https://i.ibb.co/60R9pVN/akshay-diadram.jpg)
+
 
 
 
@@ -47,5 +49,8 @@ Hardware
 ***
 
 Pertinent Information 3
+
+
+![](https://i.ibb.co/BfzWL02/abishek-diagram.jpg)
 
 It is Arduino based paper currency counting machine a sensor. Using IR sensor this machine counts and sorts the coins in different section with the help of an Infrared Sensor.
