@@ -1,4 +1,4 @@
-Pertinent Information 1
+## Pertinent Information 1
 
 Introduction
 
@@ -27,7 +27,7 @@ https://courses.ece.cornell.edu/ece5990/ECE5725_Spring2018_Projects/sl2954_gc535
 
 
 ***
-Pertinent Information 2
+## Pertinent Information 2
 
 How it works : https://youtu.be/R6OPFV0uBOA 
 
@@ -48,7 +48,7 @@ Hardware
 
 ***
 
-Pertinent Information 3
+## Pertinent Information 3
 
 
 ![](https://i.ibb.co/BfzWL02/abishek-diagram.jpg)
