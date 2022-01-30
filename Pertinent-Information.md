@@ -29,7 +29,7 @@ https://courses.ece.cornell.edu/ece5990/ECE5725_Spring2018_Projects/sl2954_gc535
 ***
 ## Pertinent Information 2
 
-How it works : https://youtu.be/R6OPFV0uBOA 
+ https://youtu.be/4ZLjvlN6iL0
 
 ![](https://i.ibb.co/60R9pVN/akshay-diadram.jpg)
 
