@@ -76,7 +76,11 @@ LCD
 
 Function:
 Insert a coin at machine coin will be counted with respect in their size each sorting slot containes IR sensor each ir sensor wil detect the coin size 
-IR sensor should sense the coins and gives high output value. 
+IR sensor should sense the coins and gives high output value.
+
+
+
+![](https://i.ibb.co/w75t885/kavashi-2.jpg) 
 
 
 
