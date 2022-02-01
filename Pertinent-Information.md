@@ -54,3 +54,30 @@ Hardware
 ![](https://i.ibb.co/BfzWL02/abishek-diagram.jpg)
 
 It is Arduino based paper currency counting machine a sensor. Using IR sensor this machine counts and sorts the coins in different section with the help of an Infrared Sensor.
+
+
+
+***
+
+Pertinent information 4
+
+component
+arduino uno
+
+IR sensor
+
+breadboard
+
+connecting wire
+
+dc motor
+
+LCD
+
+Function:
+Insert a coin at machine coin will be counted with respect in their size each sorting slot containes IR sensor each ir sensor wil detect the coin size 
+IR sensor should sense the coins and gives high output value. 
+
+
+
+
