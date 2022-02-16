@@ -63,6 +63,30 @@ Justification of the Given Scores:
 
 
 ***
-4.4 Selected Design
+ Selected Design
 
 ![akshay 2 (2)](https://user-images.githubusercontent.com/97378394/154293381-f1b53f5f-8550-4dc1-8f47-2c1c9323d6e4.jpeg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
+
+Subsystem List
+|Si no|Subsystem|
+|-----|---------|
+|01|Moving coin|
+|02|Sensing the coin|
+|03|collecting the coin|
