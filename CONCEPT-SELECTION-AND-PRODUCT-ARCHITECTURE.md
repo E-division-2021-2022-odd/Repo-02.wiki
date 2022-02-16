@@ -28,3 +28,33 @@ Pugh chart
 |score(+)||13|32|12|0|
 |score(-)||21|5|14|0|
 |Total||-8|27|-2|0|
+
+
+
+
+***
+Task 3
+Justification of the Given Scores:
+
+|Design Number|objective|score Alloted|justification for the given score|
+|-------------|---------|-------------|---------------------------------|
+|01|safty|-5|It is not a manualy used machine|
+||Easy to use|0|It is similar to the design 4|
+||Protability|6|It is better as compare to design 4|
+||use of parts|-16|In this parts are less used|
+||cost|7|It is high costly|
+|02|safty|-5|It is work manualy used machine|
+||easy to use|18|It is more comfartable to use ascome compare to design 4|
+||protability|6|it is well portability comparing design 4|
+||uses of parts|In this more parts are used as compare to design 4|
+||cost|0|It is over the bugjet|
+|03|safty|5|It is good as compare to all design|
+||easy to use|0|It is similar as design 4|
+||protability|-6|It is poor useage of portability|
+||uses of parts|-8|It is too less use of parts as compare to design 4|
+||cost|7|It is less costly as compare to design 4|
+|04|Safty|Datum|-------------------------------------|
+||easy to use|Datum|---------------------------------|
+||protability|Datum|---------------------------------|
+||uses of parts|Datum|-------------------------------|
+||cost|Datum|----------------------------------------|
