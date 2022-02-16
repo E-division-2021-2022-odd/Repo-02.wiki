@@ -58,3 +58,9 @@ Justification of the Given Scores:
 ||protability|Datum|---------------------------------|
 ||uses of parts|Datum|-------------------------------|
 ||cost|Datum|----------------------------------------|
+
+
+
+
+***
+4.4 Selected Design
