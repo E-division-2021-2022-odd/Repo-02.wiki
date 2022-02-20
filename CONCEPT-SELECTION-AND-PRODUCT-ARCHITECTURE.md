@@ -90,3 +90,13 @@ Subsystem List
 |01|Moving coin|
 |02|Sensing the coin|
 |03|collecting the coin|
+
+
+
+***
+Flow Chart
+
+
+
+
+![](https://i.ibb.co/80ZFby3/Screenshot-12.png)
