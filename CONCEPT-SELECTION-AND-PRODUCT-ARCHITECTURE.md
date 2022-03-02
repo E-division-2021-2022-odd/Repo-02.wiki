@@ -65,7 +65,13 @@ Justification of the Given Scores:
 ***
  Selected Design
 
-![akshay 2 (2)](https://user-images.githubusercontent.com/97378394/154293381-f1b53f5f-8550-4dc1-8f47-2c1c9323d6e4.jpeg)
+
+
+
+
+
+
+![](https://i.ibb.co/1Z7WV8v/slider-2.jpg)
 
 
 
