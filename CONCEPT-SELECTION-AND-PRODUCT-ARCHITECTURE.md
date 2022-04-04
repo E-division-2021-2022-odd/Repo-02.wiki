@@ -111,3 +111,25 @@ Flow Chart
 
 
 
+
+
+
+
+
+***
+3 D moldel
+
+
+
+
+
+![](https://i.ibb.co/8dHsy6n/autodesk-model.jpg)
+
+
+
+
+
+
+
+
+
