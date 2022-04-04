@@ -133,3 +133,29 @@ Flow Chart
 
 
 
+
+
+
+
+
+***
+Circuit connection
+
+
+
+
+
+
+
+
+
+![](https://i.ibb.co/C9MRP80/circuit-diagram.png)
+
+
+
+
+
+
+
+
+
