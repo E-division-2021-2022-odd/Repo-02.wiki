@@ -11,3 +11,20 @@
 
 
 
+
+
+
+***
+# Circuit Connection
+
+
+
+
+
+
+![](https://i.ibb.co/C9MRP80/circuit-diagram.png)
+
+
+
+
+
