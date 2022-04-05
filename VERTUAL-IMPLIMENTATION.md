@@ -42,6 +42,17 @@ Circuit Diagram
 
 
 
+***
+# Sprint 1
+
+
+
+
+
+![](https://i.ibb.co/D4zG5H5/sprint-1.jpg)
+
+
+
 
 
 
