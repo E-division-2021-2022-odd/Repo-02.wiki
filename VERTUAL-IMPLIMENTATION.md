@@ -106,4 +106,21 @@ Circuit Diagram
 
 
 
+***
+# Bill of Material
+
+
+
+
+
+
+
+![](https://i.ibb.co/VgDh99m/bill-of-material.jpg)
+
+
+
+
+
+
+
 
